@@ -59,5 +59,7 @@ ships unsigned (`ALLOW_UNSIGNED=1`). Send new packages as pull requests.
 ## リンク
 
 - ZIGNOS: <https://studio-nosa-tech.github.io/>
+- Discord: <https://discord.gg/YSVZM5jH75>
+- フォーラム: <https://github.com/studio-nosa-tech/zignos/discussions>
 - ドキュメント: <https://studio-nosa-tech.github.io/docs/system/overlays/>
 - レシピツリー: <https://github.com/studio-nosa-tech/zignos-recipes>
